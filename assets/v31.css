@@ -1,0 +1,23 @@
+/* V3.1. Loaded after styles.css. Does not replace the existing stylesheet. */
+
+/* Chart illustration: keep the original frame so labels are not cropped. */
+.gallery .frame--native {
+  aspect-ratio: 1672 / 941;
+  background: #10202b;
+}
+
+.gallery .frame--native img {
+  object-fit: contain;
+  object-position: center;
+}
+
+.gallery figure:hover .frame--native img {
+  transform: none;
+}
+
+/* Year range stays on one line in the existing timeline column. */
+.tl-year--range {
+  font-size: clamp(32px, 3.2vw, 48px);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
